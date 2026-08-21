@@ -44,8 +44,8 @@ function onReset() {
       <div>
         <q-btn label="SUBMIT" type="submit" color="primary" />
         <q-btn
-          label="RESET"
-          type="reset"
+          label="RESET(リセット)"
+          type="reset(リセット)"
           color="primary"
           flat
           class="q-ml-sm"
