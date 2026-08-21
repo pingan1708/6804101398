@@ -38,6 +38,9 @@ function onReset() {
       />
       <q-input filled type="number" label="Your age(อายุ) *" />
       <q-toggle label="I accept the license and terms" />
+      <q-input filled label="Your name *" hint="Name and surname" />
+      <q-input filled type="number" label="Your age *" />
+      <q-toggle label="I accept the license and terms(我接受许可和条款语言)" />
       <div>
         <q-btn label="SUBMIT" type="submit" color="primary" />
         <q-btn
